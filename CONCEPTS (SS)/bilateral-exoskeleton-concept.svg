@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system-body, ui-sans-serif, -apple-system, system-ui, Segoe UI, Helvetica, Apple Color Emoji, Arial, sans-serif, Segoe UI Emoji, Segoe UI Symbol" font-weight="400" fill="currentColor" style="color:rgb(248, 248, 242)" viewBox="0 0 360 370" width="360" height="370" role="img" aria-labelledby="concept-title concept-description">
+  <title id="concept-title">Bilateral lower-limb exoskeleton concept</title>
+  <desc id="concept-description">Front view showing the electronics and power unit, waist support, hip and knee joints, ankle interfaces, and foot platforms.</desc>
+  <rect width="360" height="370" rx="10" fill="#0f172a" />
+  <rect x="130" y="67" width="100" height="89" rx="18" fill="#64748b" opacity=".12" />
+  <circle cx="180" cy="37" r="24" stroke="currentColor" stroke-width="1.5" fill="#94a3b8" fill-opacity=".15" />
+  <path d="M146 76 L116 148 L112 189 M214 76 L244 148 L248 189" stroke="#94a3b8" stroke-width="12" stroke-linecap="round" fill="none" opacity=".45" />
+  <rect x="153" y="72" width="54" height="69" rx="8" fill="#174b69" stroke="#1597a9" stroke-width="2" />
+  <rect x="128" y="142" width="104" height="22" rx="5" fill="#174b69" />
+  <path d="M140 162 L140 245 L140 326" stroke="#94a3b8" stroke-width="25" stroke-linecap="round" opacity=".22" />
+  <path d="M140 162 L140 245 L140 326" stroke="#1597a9" stroke-width="9" fill="none" />
+  <rect x="124" y="196" width="32" height="13" rx="3" fill="#174b69" />
+  <rect x="124" y="279" width="32" height="13" rx="3" fill="#174b69" />
+  <circle cx="140" cy="166" r="12" fill="#174b69" stroke="#22b8cf" stroke-width="2" />
+  <circle cx="140" cy="166" r="4" fill="#22b8cf" />
+  <circle cx="140" cy="245" r="12" fill="#174b69" stroke="#22b8cf" stroke-width="2" />
+  <circle cx="140" cy="245" r="4" fill="#22b8cf" />
+  <circle cx="140" cy="326" r="12" fill="#174b69" stroke="#22b8cf" stroke-width="2" />
+  <circle cx="140" cy="326" r="4" fill="#22b8cf" />
+  <rect x="119" y="334" width="42" height="13" rx="4" fill="#174b69" />
+  <path d="M220 162 L220 245 L220 326" stroke="#94a3b8" stroke-width="25" stroke-linecap="round" opacity=".22" />
+  <path d="M220 162 L220 245 L220 326" stroke="#1597a9" stroke-width="9" fill="none" />
+  <rect x="204" y="196" width="32" height="13" rx="3" fill="#174b69" />
+  <rect x="204" y="279" width="32" height="13" rx="3" fill="#174b69" />
+  <circle cx="220" cy="166" r="12" fill="#174b69" stroke="#22b8cf" stroke-width="2" />
+  <circle cx="220" cy="166" r="4" fill="#22b8cf" />
+  <circle cx="220" cy="245" r="12" fill="#174b69" stroke="#22b8cf" stroke-width="2" />
+  <circle cx="220" cy="245" r="4" fill="#22b8cf" />
+  <circle cx="220" cy="326" r="12" fill="#174b69" stroke="#22b8cf" stroke-width="2" />
+  <circle cx="220" cy="326" r="4" fill="#22b8cf" />
+  <rect x="199" y="334" width="42" height="13" rx="4" fill="#174b69" />
+  <g stroke="currentColor" stroke-width=".8" opacity=".6" fill="none">
+    <path d="M207 94 H252 V81 H266" />
+    <path d="M128 151 H65 V130 H12" />
+    <path d="M232 166 H263" />
+    <path d="M128 245 H76 V233 H12" />
+    <path d="M232 326 H260 V303 H270" />
+    <path d="M119 340 H75 V352 H12" />
+  </g>
+  <g fill="currentColor" font-size="10.5">
+    <text x="267" y="76">Electronics</text>
+    <text x="267" y="89">and power</text>
+    <text x="12" y="117">Waist support</text>
+    <text x="266" y="163">Hip joint</text>
+    <text x="12" y="228">Knee joint</text>
+    <text x="268" y="298">Ankle</text>
+    <text x="268" y="311">interface</text>
+    <text x="12" y="365">Foot platform</text>
+  </g>
+</svg>
